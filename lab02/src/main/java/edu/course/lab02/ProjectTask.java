@@ -20,7 +20,7 @@ public class ProjectTask {
         this.id = id;
         this.title = title;
         this.estimatedHours = estimatedHours;
-        this.status = TaskStatus.TODO; // новая задача в статусе TODO
+        this.status = TaskStatus.TODO; // новая задача в статусе todo
     }
 
     // меняется ТОЛЬКО через этот метод сеттера нет
